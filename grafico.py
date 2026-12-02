@@ -7,5 +7,5 @@ from resolucao import df_transacoes
 contagem_operacao = df_transacoes['operacao'].value_counts()
 
 # 2. Criar e exibir o grafico com barras:
-contagem_operacao.plot(kind='bar', tittle='Tipo de Operação')
+contagem_operacao.plot(kind='bar', title='Tipo de Operação')
 plt.show()
