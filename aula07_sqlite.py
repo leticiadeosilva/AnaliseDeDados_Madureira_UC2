@@ -102,4 +102,3 @@ LIMIT 5
 df_desafio3 = pd.read_sql_query(query_desafio3, conexao)
 print("\nDesafio 3 - Top 5 categorias que mais faturaram")
 print(df_desafio3)
-conexao.close()
