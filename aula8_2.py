@@ -14,12 +14,12 @@ distancia_vt = (media_vt - mediana_vt) / mediana_vt
 
 print(f'\nMédia: R$ {media_vt:.2f}')
 print(f'Mediana: R$ {mediana_vt:.2f}')
-print(f'Distância: R${distancia_vt * 100:.2f}%')
+print(f'Distância: {distancia_vt * 100:.2f}%')
 
 if abs(distancia_vt) <= 0.10:    
     print('A média é confiável')
 elif abs(distancia_vt) <0.25:          
-    print("Influência moderadade valores extremos")
+    print("Influência moderada de valores extremos")
 else:
     print('Média não confiável! Use Mediana como referência')
     
