@@ -6,8 +6,6 @@ linhas = []
 
 with open('vendas_sujas_aula09.csv', 'r', encoding='utf-8') as f:
     for partes in csv.reader(f):
-        if len(partes) == 6: 
-            partes = partes [:3] + [f'{partes[3]}.{partes[4]}'] + [partes[5]]
         linhas.append(partes)
 
 df_v= pd.DataFrame(linhas[1:], columns=linhas[0])
@@ -37,7 +35,6 @@ print('\nDatas Inválidas/vazias:', df_v['data_compra'].isna().sum())
 
 df_v['data_fmt'] = df_v['data_compra'].dt.strftime('%d/%m/%y')
 df_v['data_fmt'] = df_v['data_fmt'].fillna("DATA INVÁLIDA")
-
 
 
 media_antes = df_v['valor_pago'].mean()
